@@ -1,0 +1,601 @@
+name,description,category,location,latitude,longitude,urgency,status,created_at
+Resident,An exposed cable is hanging low near the footpath.,Electricity,Gajuwaka,17.720836,83.3993,2,Open,2026-12-16T00:00:00
+S. Rao,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,MVP Colony,17.708926,83.23894,1,In Progress,2026-11-09T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop.,Roads,Seethammadhara,17.6705,83.280234,3,Open,2026-10-13T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Gajuwaka,17.786019,83.267134,2,In Progress,2026-12-13T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged.,Drainage,Dwaraka Nagar,17.789445,83.306852,1,Open,2026-11-19T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Dwaraka Nagar,17.668836,83.335179,1,In Progress,2026-12-01T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,MVP Colony,17.716433,83.37718,3,Open,2026-11-01T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Gajuwaka,17.731324,83.328677,2,Open,2026-11-30T00:00:00
+Anonymous,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,NAD Junction,17.782372,83.281429,2,Resolved,2026-10-06T00:00:00
+S. Rao,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Seethammadhara,17.668236,83.194623,2,Resolved,2026-10-03T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Rushikonda,17.665319,83.217651,2,In Progress,2026-10-15T00:00:00
+Resident,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,NAD Junction,17.766729,83.319451,1,In Progress,2026-12-19T00:00:00
+Resident,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Madhurawada,17.822524,83.226338,2,Open,2026-10-04T00:00:00
+A. Kumar,A traffic signal is stuck at the junction.,Public Safety,Madhurawada,17.685475,83.295219,3,Open,2026-11-11T00:00:00
+S. Rao,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Madhurawada,17.766278,83.305223,3,Open,2026-10-29T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Gajuwaka,17.742332,83.371074,2,In Progress,2026-11-18T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Gopalapatnam,17.683674,83.369199,2,Resolved,2026-10-13T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously.,Electricity,NAD Junction,17.806915,83.200608,2,In Progress,2026-12-15T00:00:00
+Resident,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Gopalapatnam,17.697162,83.199432,1,Open,2026-10-22T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,NAD Junction,17.807296,83.309263,1,Resolved,2026-10-18T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow.,Drainage,Gopalapatnam,17.699887,83.212652,2,Resolved,2026-11-26T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,MVP Colony,17.748503,83.30732,2,Open,2026-10-31T00:00:00
+S. Rao,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Dwaraka Nagar,17.816559,83.228629,2,In Progress,2026-10-08T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,NAD Junction,17.760651,83.28852,2,In Progress,2026-12-02T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,NAD Junction,17.654762,83.229589,2,Open,2026-10-14T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,Rushikonda,17.773883,83.230614,2,Resolved,2026-12-17T00:00:00
+S. Rao,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,MVP Colony,17.728985,83.194163,2,Open,2026-10-31T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection.,Public Safety,MVP Colony,17.737532,83.343071,2,In Progress,2026-11-24T00:00:00
+A. Kumar,A traffic signal is stuck at the junction.,Public Safety,Gajuwaka,17.681112,83.357778,2,In Progress,2026-12-16T00:00:00
+S. Rao,No illumination from the lamp post near the park.,Street Lighting,Seethammadhara,17.789327,83.299763,2,Open,2026-10-10T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,MVP Colony,17.824331,83.200609,2,In Progress,2026-11-09T00:00:00
+S. Rao,No illumination from the lamp post near the park.,Street Lighting,Gopalapatnam,17.671523,83.313979,1,Open,2026-10-15T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Gopalapatnam,17.695371,83.318104,1,Resolved,2026-12-13T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Gajuwaka,17.785871,83.264987,1,Resolved,2026-12-02T00:00:00
+Resident,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,MVP Colony,17.690938,83.311729,1,Open,2026-12-21T00:00:00
+Resident,Waste is piling up beside the community bins.,Sanitation,Dwaraka Nagar,17.69523,83.216133,2,Resolved,2026-11-23T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,MVP Colony,17.759648,83.249838,1,Resolved,2026-12-15T00:00:00
+Resident,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Gajuwaka,17.80206,83.365157,2,Open,2026-12-08T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Rushikonda,17.754546,83.294488,3,Resolved,2026-11-05T00:00:00
+Anonymous,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,NAD Junction,17.666941,83.209142,3,Resolved,2026-11-20T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,Gajuwaka,17.692668,83.352025,2,In Progress,2026-10-19T00:00:00
+S. Rao,Garbage has not been collected for several days.,Sanitation,Rushikonda,17.742772,83.382646,2,Open,2026-12-10T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,Gajuwaka,17.710057,83.374764,1,In Progress,2026-10-17T00:00:00
+S. Rao,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Madhurawada,17.743562,83.265007,3,In Progress,2026-11-19T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Gajuwaka,17.715493,83.398489,1,Open,2026-12-18T00:00:00
+Resident,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Madhurawada,17.744401,83.255141,2,In Progress,2026-12-08T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Rushikonda,17.791614,83.195109,3,Resolved,2026-11-15T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,Gopalapatnam,17.70188,83.379596,3,In Progress,2026-12-06T00:00:00
+S. Rao,Waste is piling up beside the community bins.,Sanitation,NAD Junction,17.709048,83.388566,2,In Progress,2026-11-29T00:00:00
+Anonymous,The streetlight outside the park is not working.,Street Lighting,MVP Colony,17.707961,83.187557,1,Resolved,2026-10-28T00:00:00
+Anonymous,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Dwaraka Nagar,17.798297,83.237972,3,Resolved,2026-11-10T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Seethammadhara,17.68088,83.348036,3,Resolved,2026-10-27T00:00:00
+S. Rao,The streetlight outside the park is not working.,Street Lighting,Madhurawada,17.716785,83.208313,3,Resolved,2026-10-18T00:00:00
+Resident,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Dwaraka Nagar,17.78262,83.240566,2,In Progress,2026-11-05T00:00:00
+Resident,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Dwaraka Nagar,17.76115,83.260634,1,Resolved,2026-11-23T00:00:00
+Anonymous,No illumination from the lamp post near the park.,Street Lighting,Madhurawada,17.735133,83.229887,2,Open,2026-12-06T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Seethammadhara,17.714705,83.368408,2,In Progress,2026-11-28T00:00:00
+Resident,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Dwaraka Nagar,17.811055,83.342451,2,Resolved,2026-11-25T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,Dwaraka Nagar,17.711283,83.22631,2,Resolved,2026-10-20T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Dwaraka Nagar,17.703713,83.347407,3,Open,2026-11-28T00:00:00
+Resident,Garbage has not been collected for several days.,Sanitation,NAD Junction,17.762427,83.36107,1,In Progress,2026-12-20T00:00:00
+Resident,A traffic signal is stuck at the junction.,Public Safety,Rushikonda,17.825808,83.197515,1,In Progress,2026-12-10T00:00:00
+S. Rao,Sewage water is backing up because the drain is clogged.,Drainage,Gopalapatnam,17.815477,83.379918,1,Resolved,2026-10-23T00:00:00
+A. Kumar,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,NAD Junction,17.729265,83.278128,2,Resolved,2026-12-19T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,NAD Junction,17.737977,83.32437,2,Open,2026-11-17T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Gopalapatnam,17.703889,83.286197,3,In Progress,2026-10-25T00:00:00
+A. Kumar,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,MVP Colony,17.739532,83.399119,2,In Progress,2026-11-15T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Dwaraka Nagar,17.690019,83.260745,1,Resolved,2026-10-25T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Rushikonda,17.650953,83.220401,2,Open,2026-11-16T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Seethammadhara,17.715545,83.365962,2,In Progress,2026-10-12T00:00:00
+Anonymous,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Gajuwaka,17.717005,83.203135,2,In Progress,2026-10-18T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Madhurawada,17.826251,83.204671,1,In Progress,2026-11-07T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow.,Drainage,MVP Colony,17.738135,83.18313,2,Open,2026-12-16T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Madhurawada,17.775428,83.191744,1,Open,2026-10-27T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Dwaraka Nagar,17.730093,83.261924,2,In Progress,2026-11-04T00:00:00
+Anonymous,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,MVP Colony,17.81975,83.274573,1,Open,2026-12-17T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Seethammadhara,17.670446,83.260531,2,Resolved,2026-10-19T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow.,Drainage,Madhurawada,17.811463,83.213118,2,In Progress,2026-10-17T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,Dwaraka Nagar,17.720571,83.378608,3,In Progress,2026-11-03T00:00:00
+A. Kumar,No illumination from the lamp post near the park.,Street Lighting,Gopalapatnam,17.817487,83.31888,2,Open,2026-10-29T00:00:00
+S. Rao,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Dwaraka Nagar,17.716392,83.308885,1,Resolved,2026-10-14T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Madhurawada,17.789479,83.37853,1,Open,2026-10-13T00:00:00
+A. Kumar,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Seethammadhara,17.778878,83.275393,1,Resolved,2026-11-11T00:00:00
+S. Rao,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Gajuwaka,17.70352,83.227859,3,Open,2026-10-18T00:00:00
+Anonymous,No illumination from the lamp post near the park.,Street Lighting,Gajuwaka,17.797587,83.352299,3,Open,2026-12-14T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Madhurawada,17.772171,83.209551,3,In Progress,2026-11-04T00:00:00
+S. Rao,A deep pothole has formed near the bus stop.,Roads,Madhurawada,17.66512,83.198704,1,Resolved,2026-11-28T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged.,Drainage,Gopalapatnam,17.688491,83.398999,1,In Progress,2026-12-18T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously.,Electricity,MVP Colony,17.694767,83.390966,1,In Progress,2026-12-19T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath.,Electricity,Seethammadhara,17.730603,83.277685,1,Resolved,2026-11-18T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Gopalapatnam,17.730665,83.220811,3,Open,2026-10-18T00:00:00
+Resident,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,NAD Junction,17.743513,83.209972,2,Open,2026-10-19T00:00:00
+S. Rao,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Rushikonda,17.793704,83.230609,2,Resolved,2026-10-26T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.694863,83.334559,3,Open,2026-10-28T00:00:00
+S. Rao,No illumination from the lamp post near the park.,Street Lighting,Dwaraka Nagar,17.714442,83.246545,2,In Progress,2026-11-26T00:00:00
+S. Rao,A burst water pipeline is flooding the street.,Water Supply,Dwaraka Nagar,17.665049,83.382371,2,Resolved,2026-10-26T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow.,Drainage,Seethammadhara,17.652197,83.286988,2,In Progress,2026-11-08T00:00:00
+S. Rao,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Dwaraka Nagar,17.669616,83.212545,2,In Progress,2026-11-12T00:00:00
+Resident,A damaged electric wire is hanging dangerously.,Electricity,Gopalapatnam,17.736138,83.340585,2,In Progress,2026-11-08T00:00:00
+Anonymous,Garbage has not been collected for several days.,Sanitation,Rushikonda,17.732466,83.217522,1,Open,2026-12-08T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.829614,83.203792,2,Resolved,2026-11-28T00:00:00
+Resident,Garbage has not been collected for several days.,Sanitation,Rushikonda,17.698028,83.307736,2,Open,2026-11-27T00:00:00
+S. Rao,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,MVP Colony,17.73002,83.352067,1,Open,2026-12-14T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,NAD Junction,17.811054,83.383085,2,Resolved,2026-10-18T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Gopalapatnam,17.764926,83.287796,2,In Progress,2026-12-13T00:00:00
+A. Kumar,No illumination from the lamp post near the park.,Street Lighting,Rushikonda,17.731002,83.299499,3,In Progress,2026-12-07T00:00:00
+S. Rao,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,MVP Colony,17.729511,83.371313,1,In Progress,2026-10-01T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,Rushikonda,17.800124,83.368312,1,Resolved,2026-12-10T00:00:00
+Resident,A deep pothole has formed near the bus stop.,Roads,Madhurawada,17.699191,83.281842,2,Open,2026-11-08T00:00:00
+S. Rao,Waste is piling up beside the community bins.,Sanitation,NAD Junction,17.706351,83.353612,2,In Progress,2026-10-16T00:00:00
+A. Kumar,The streetlight outside the park is not working.,Street Lighting,Madhurawada,17.715814,83.387732,1,In Progress,2026-10-07T00:00:00
+Anonymous,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Gajuwaka,17.808252,83.347909,1,In Progress,2026-12-16T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Seethammadhara,17.790658,83.358357,1,Resolved,2026-10-01T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,NAD Junction,17.763602,83.200238,1,Resolved,2026-10-08T00:00:00
+Anonymous,No illumination from the lamp post near the park.,Street Lighting,Gajuwaka,17.761578,83.206473,1,Resolved,2026-10-24T00:00:00
+A. Kumar,No illumination from the lamp post near the park.,Street Lighting,Madhurawada,17.672583,83.266914,2,Open,2026-10-21T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Seethammadhara,17.699457,83.336229,1,Open,2026-11-03T00:00:00
+A. Kumar,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Dwaraka Nagar,17.808602,83.38381,3,Resolved,2026-10-17T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Seethammadhara,17.744704,83.243723,3,In Progress,2026-12-11T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,NAD Junction,17.787187,83.371173,1,In Progress,2026-10-16T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,MVP Colony,17.716179,83.390582,3,Resolved,2026-10-09T00:00:00
+Resident,Garbage has not been collected for several days.,Sanitation,Gopalapatnam,17.734653,83.290749,2,Open,2026-11-23T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath.,Electricity,Gajuwaka,17.826072,83.240258,3,In Progress,2026-12-13T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Madhurawada,17.792357,83.321135,2,Open,2026-12-05T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Madhurawada,17.816316,83.317639,1,In Progress,2026-11-23T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Madhurawada,17.719784,83.193733,3,Resolved,2026-10-01T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Dwaraka Nagar,17.730017,83.286178,2,Resolved,2026-10-08T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath.,Electricity,Gopalapatnam,17.673605,83.303619,3,Open,2026-10-15T00:00:00
+S. Rao,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,NAD Junction,17.805159,83.389575,3,In Progress,2026-12-07T00:00:00
+Anonymous,Waste is piling up beside the community bins.,Sanitation,Madhurawada,17.827736,83.265986,1,Resolved,2026-12-07T00:00:00
+Anonymous,Garbage has not been collected for several days.,Sanitation,Dwaraka Nagar,17.785522,83.375842,2,Resolved,2026-12-14T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Rushikonda,17.767266,83.29236,2,Resolved,2026-12-13T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Dwaraka Nagar,17.740919,83.322722,2,Open,2026-10-30T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,NAD Junction,17.794734,83.372591,2,Open,2026-10-26T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gajuwaka,17.788038,83.389343,3,In Progress,2026-12-21T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.741675,83.306705,3,Resolved,2026-11-25T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged.,Drainage,Rushikonda,17.787045,83.180412,2,Resolved,2026-12-13T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath.,Electricity,Madhurawada,17.829974,83.233581,2,Open,2026-10-15T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Rushikonda,17.72855,83.197946,3,Resolved,2026-12-20T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Dwaraka Nagar,17.749113,83.233656,3,Resolved,2026-12-10T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath.,Electricity,Gajuwaka,17.65809,83.241147,2,Resolved,2026-10-28T00:00:00
+Anonymous,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Rushikonda,17.67385,83.226214,3,Resolved,2026-11-30T00:00:00
+A. Kumar,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Gopalapatnam,17.746358,83.306222,1,Open,2026-10-01T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Gopalapatnam,17.716451,83.346917,2,Open,2026-11-09T00:00:00
+A. Kumar,Garbage has not been collected for several days.,Sanitation,Seethammadhara,17.660466,83.35111,2,Open,2026-10-16T00:00:00
+S. Rao,The streetlight outside the park is not working.,Street Lighting,Seethammadhara,17.824793,83.30652,3,Open,2026-10-29T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow.,Drainage,Rushikonda,17.789988,83.328838,2,In Progress,2026-12-14T00:00:00
+Resident,No illumination from the lamp post near the park.,Street Lighting,Madhurawada,17.734559,83.274813,3,Open,2026-10-03T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Madhurawada,17.78822,83.266138,2,Open,2026-12-11T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,Madhurawada,17.709596,83.362338,2,Open,2026-11-03T00:00:00
+Anonymous,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Seethammadhara,17.65214,83.252491,1,Resolved,2026-12-10T00:00:00
+Resident,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gajuwaka,17.680176,83.395336,2,In Progress,2026-12-14T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Seethammadhara,17.735387,83.345183,2,Resolved,2026-11-20T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,NAD Junction,17.65924,83.277044,2,In Progress,2026-11-01T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Madhurawada,17.800905,83.395836,1,Resolved,2026-10-23T00:00:00
+S. Rao,A burst water pipeline is flooding the street.,Water Supply,Gajuwaka,17.696151,83.256374,3,In Progress,2026-11-18T00:00:00
+Anonymous,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Madhurawada,17.71714,83.345177,1,Open,2026-12-07T00:00:00
+Resident,Garbage has not been collected for several days.,Sanitation,Seethammadhara,17.808859,83.199532,2,Resolved,2026-12-12T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Gajuwaka,17.796172,83.195877,3,Open,2026-11-13T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,Gopalapatnam,17.717747,83.250095,2,In Progress,2026-10-12T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,MVP Colony,17.793796,83.212356,3,Open,2026-11-07T00:00:00
+Resident,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,NAD Junction,17.677924,83.274611,2,In Progress,2026-11-18T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Seethammadhara,17.810589,83.322548,3,Open,2026-12-03T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Dwaraka Nagar,17.816713,83.322356,2,Open,2026-10-08T00:00:00
+Anonymous,A traffic signal is stuck at the junction.,Public Safety,NAD Junction,17.796231,83.323858,2,Open,2026-12-10T00:00:00
+A. Kumar,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Gopalapatnam,17.770267,83.350787,3,In Progress,2026-10-20T00:00:00
+A. Kumar,Waste is piling up beside the community bins.,Sanitation,MVP Colony,17.809023,83.287731,2,Open,2026-11-27T00:00:00
+Resident,Waste is piling up beside the community bins.,Sanitation,Madhurawada,17.671114,83.209446,2,Resolved,2026-12-09T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Seethammadhara,17.671592,83.369404,2,Open,2026-12-04T00:00:00
+Resident,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Dwaraka Nagar,17.67216,83.299758,2,In Progress,2026-11-28T00:00:00
+A. Kumar,A burst water pipeline is flooding the street.,Water Supply,MVP Colony,17.668695,83.196062,1,Open,2026-10-06T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,Madhurawada,17.825447,83.210713,3,In Progress,2026-11-25T00:00:00
+Resident,No illumination from the lamp post near the park.,Street Lighting,Seethammadhara,17.747685,83.327007,1,Open,2026-10-28T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously.,Electricity,Dwaraka Nagar,17.816354,83.259179,3,In Progress,2026-12-13T00:00:00
+A. Kumar,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,NAD Junction,17.658234,83.31249,1,Resolved,2026-10-22T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Gopalapatnam,17.760899,83.399167,2,Open,2026-10-26T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop.,Roads,Rushikonda,17.827103,83.352839,2,Resolved,2026-10-06T00:00:00
+S. Rao,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Rushikonda,17.816328,83.318867,3,In Progress,2026-12-18T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,Dwaraka Nagar,17.768507,83.203936,1,Open,2026-11-25T00:00:00
+Resident,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Madhurawada,17.698071,83.197645,2,In Progress,2026-12-01T00:00:00
+Resident,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,MVP Colony,17.786161,83.237274,3,Open,2026-10-24T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Gajuwaka,17.694948,83.35066,3,Resolved,2026-11-01T00:00:00
+Resident,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Gopalapatnam,17.684058,83.215416,3,In Progress,2026-10-08T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Gopalapatnam,17.817347,83.376544,2,In Progress,2026-11-24T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,NAD Junction,17.731327,83.356225,2,Resolved,2026-11-09T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Seethammadhara,17.657303,83.195826,1,Open,2026-12-11T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection.,Public Safety,NAD Junction,17.710687,83.322973,1,Resolved,2026-12-01T00:00:00
+A. Kumar,No illumination from the lamp post near the park.,Street Lighting,Seethammadhara,17.796031,83.218169,2,Open,2026-11-27T00:00:00
+A. Kumar,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,NAD Junction,17.759079,83.336497,1,Resolved,2026-10-17T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,MVP Colony,17.800906,83.251035,3,Resolved,2026-11-17T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Madhurawada,17.793605,83.359499,2,Resolved,2026-10-25T00:00:00
+S. Rao,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Rushikonda,17.825463,83.234388,2,In Progress,2026-10-28T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Seethammadhara,17.677409,83.312941,2,Resolved,2026-10-25T00:00:00
+Resident,No illumination from the lamp post near the park.,Street Lighting,Gajuwaka,17.792101,83.289919,1,Resolved,2026-11-08T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop.,Roads,Rushikonda,17.669237,83.316545,2,Resolved,2026-12-13T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Gajuwaka,17.801314,83.395041,2,Open,2026-12-12T00:00:00
+S. Rao,Sewage water is backing up because the drain is clogged.,Drainage,Rushikonda,17.710764,83.32769,2,Open,2026-12-04T00:00:00
+A. Kumar,Waste is piling up beside the community bins.,Sanitation,Madhurawada,17.705843,83.350715,1,Open,2026-11-07T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,Gopalapatnam,17.687337,83.29319,2,Resolved,2026-12-17T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection.,Public Safety,Dwaraka Nagar,17.815199,83.220968,2,In Progress,2026-10-14T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,NAD Junction,17.763882,83.236217,1,Open,2026-10-16T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.800136,83.21838,2,In Progress,2026-11-27T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Madhurawada,17.683466,83.261456,1,Open,2026-11-15T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,MVP Colony,17.714771,83.344514,2,In Progress,2026-12-09T00:00:00
+S. Rao,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Gopalapatnam,17.72463,83.394956,3,Open,2026-10-31T00:00:00
+S. Rao,A burst water pipeline is flooding the street.,Water Supply,Gopalapatnam,17.689244,83.364489,2,In Progress,2026-12-03T00:00:00
+A. Kumar,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Gopalapatnam,17.756981,83.370865,2,Resolved,2026-11-21T00:00:00
+Resident,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Rushikonda,17.671435,83.380725,2,Resolved,2026-10-19T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,MVP Colony,17.682137,83.312126,2,In Progress,2026-10-23T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Gajuwaka,17.671677,83.301676,3,In Progress,2026-12-13T00:00:00
+Resident,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Rushikonda,17.717352,83.255954,3,Resolved,2026-12-20T00:00:00
+Resident,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Seethammadhara,17.807299,83.217627,3,Open,2026-11-01T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Dwaraka Nagar,17.73082,83.214611,3,In Progress,2026-10-26T00:00:00
+A. Kumar,The streetlight outside the park is not working.,Street Lighting,NAD Junction,17.751089,83.372401,2,Resolved,2026-11-29T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,MVP Colony,17.758091,83.198238,2,Open,2026-10-02T00:00:00
+S. Rao,Garbage has not been collected for several days.,Sanitation,Dwaraka Nagar,17.728053,83.224511,3,In Progress,2026-12-17T00:00:00
+Anonymous,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Seethammadhara,17.808113,83.267322,2,Resolved,2026-10-10T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Seethammadhara,17.738837,83.311456,1,Resolved,2026-10-24T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,NAD Junction,17.811386,83.334537,2,Open,2026-11-30T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Dwaraka Nagar,17.655371,83.354558,1,Resolved,2026-10-06T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously.,Electricity,Gajuwaka,17.679936,83.193985,2,In Progress,2026-12-11T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop.,Roads,Rushikonda,17.731841,83.32966,3,Resolved,2026-10-19T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Seethammadhara,17.667541,83.273164,2,Resolved,2026-11-28T00:00:00
+Anonymous,Waste is piling up beside the community bins.,Sanitation,Dwaraka Nagar,17.655768,83.239517,1,In Progress,2026-12-20T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow.,Drainage,NAD Junction,17.775966,83.39029,2,Resolved,2026-11-23T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Gopalapatnam,17.667125,83.384745,2,Open,2026-10-23T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Madhurawada,17.769196,83.372047,3,Resolved,2026-12-06T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Madhurawada,17.685126,83.210757,2,Open,2026-11-16T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Rushikonda,17.714222,83.180358,1,Open,2026-12-11T00:00:00
+S. Rao,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Gopalapatnam,17.773959,83.249779,2,Resolved,2026-11-05T00:00:00
+Anonymous,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Gopalapatnam,17.809172,83.259855,2,In Progress,2026-12-10T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Gajuwaka,17.808422,83.381071,1,Resolved,2026-10-02T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Madhurawada,17.744422,83.340102,1,In Progress,2026-10-21T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Gajuwaka,17.669029,83.260157,3,In Progress,2026-11-06T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Seethammadhara,17.817381,83.372606,3,Resolved,2026-10-18T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously.,Electricity,Dwaraka Nagar,17.682018,83.317324,2,Resolved,2026-12-12T00:00:00
+A. Kumar,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Gopalapatnam,17.802145,83.391155,1,In Progress,2026-11-17T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.691673,83.364763,1,In Progress,2026-12-14T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously.,Electricity,Rushikonda,17.82982,83.295776,2,Open,2026-11-12T00:00:00
+Anonymous,No illumination from the lamp post near the park.,Street Lighting,MVP Colony,17.688063,83.300851,3,In Progress,2026-11-08T00:00:00
+S. Rao,A burst water pipeline is flooding the street.,Water Supply,Gopalapatnam,17.693567,83.222476,1,Open,2026-11-05T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath.,Electricity,NAD Junction,17.797007,83.235174,2,Resolved,2026-11-24T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Madhurawada,17.810308,83.255824,3,In Progress,2026-10-22T00:00:00
+Resident,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Gopalapatnam,17.733345,83.239673,1,Open,2026-12-15T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Dwaraka Nagar,17.730043,83.359569,2,In Progress,2026-11-17T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Gopalapatnam,17.686365,83.334641,2,Open,2026-11-07T00:00:00
+A. Kumar,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Seethammadhara,17.66413,83.306779,3,In Progress,2026-12-04T00:00:00
+S. Rao,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Gajuwaka,17.73076,83.343745,2,Open,2026-11-05T00:00:00
+A. Kumar,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,NAD Junction,17.676417,83.309474,1,Resolved,2026-10-26T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,Seethammadhara,17.668586,83.251881,2,Open,2026-12-06T00:00:00
+A. Kumar,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Gajuwaka,17.721567,83.355593,2,Open,2026-10-15T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Madhurawada,17.670395,83.297903,3,Resolved,2026-12-11T00:00:00
+Resident,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,MVP Colony,17.654456,83.388706,2,Resolved,2026-10-24T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Rushikonda,17.658964,83.253284,2,Open,2026-11-07T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Gajuwaka,17.709867,83.199424,2,Open,2026-11-30T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,MVP Colony,17.657047,83.27148,2,Open,2026-10-04T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously.,Electricity,Dwaraka Nagar,17.692151,83.297718,3,Resolved,2026-11-04T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Gopalapatnam,17.697369,83.278796,3,Open,2026-12-01T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,MVP Colony,17.776644,83.371166,1,In Progress,2026-12-14T00:00:00
+Resident,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Rushikonda,17.732801,83.193235,2,In Progress,2026-10-03T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Madhurawada,17.817371,83.195318,2,Resolved,2026-12-16T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Gopalapatnam,17.713768,83.329164,2,In Progress,2026-11-03T00:00:00
+Resident,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gajuwaka,17.685913,83.18728,3,Resolved,2026-10-20T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,MVP Colony,17.708916,83.202733,2,In Progress,2026-10-22T00:00:00
+A. Kumar,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,MVP Colony,17.781394,83.189719,2,Open,2026-11-16T00:00:00
+Anonymous,A traffic signal is stuck at the junction.,Public Safety,Seethammadhara,17.754948,83.187695,1,In Progress,2026-10-24T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,Madhurawada,17.729372,83.250593,2,Resolved,2026-12-20T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Rushikonda,17.798651,83.198241,3,Open,2026-11-28T00:00:00
+Resident,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Gajuwaka,17.753928,83.335306,2,Resolved,2026-10-22T00:00:00
+Resident,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,NAD Junction,17.713502,83.335282,3,In Progress,2026-11-09T00:00:00
+Anonymous,A traffic signal is stuck at the junction.,Public Safety,MVP Colony,17.822883,83.348581,1,Open,2026-10-05T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously.,Electricity,Gopalapatnam,17.736719,83.20791,1,In Progress,2026-11-23T00:00:00
+Resident,A deep pothole has formed near the bus stop.,Roads,MVP Colony,17.751892,83.231507,2,Open,2026-11-10T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Madhurawada,17.654997,83.335437,1,In Progress,2026-11-13T00:00:00
+S. Rao,Waste is piling up beside the community bins.,Sanitation,Rushikonda,17.768564,83.398698,1,In Progress,2026-10-12T00:00:00
+Resident,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Rushikonda,17.777843,83.253107,2,In Progress,2026-11-30T00:00:00
+A. Kumar,Sewage water is backing up because the drain is clogged.,Drainage,Gajuwaka,17.771863,83.291719,2,In Progress,2026-12-05T00:00:00
+Anonymous,Waste is piling up beside the community bins.,Sanitation,Rushikonda,17.717561,83.278161,3,Resolved,2026-10-17T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Dwaraka Nagar,17.769226,83.361386,1,Resolved,2026-12-15T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop.,Roads,Dwaraka Nagar,17.822562,83.344178,2,Open,2026-10-22T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Madhurawada,17.698819,83.341821,1,In Progress,2026-11-02T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Gajuwaka,17.710992,83.212453,2,In Progress,2026-11-04T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Madhurawada,17.82795,83.28186,3,Resolved,2026-12-03T00:00:00
+S. Rao,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Madhurawada,17.770054,83.257902,2,In Progress,2026-12-07T00:00:00
+Resident,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Seethammadhara,17.773415,83.314432,2,In Progress,2026-12-09T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Rushikonda,17.739872,83.296376,1,Open,2026-10-14T00:00:00
+Resident,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Gajuwaka,17.796413,83.215404,2,Open,2026-12-19T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Seethammadhara,17.774885,83.221597,1,Open,2026-10-12T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,NAD Junction,17.66588,83.393205,2,Open,2026-11-03T00:00:00
+Resident,A deep pothole has formed near the bus stop.,Roads,NAD Junction,17.78031,83.255152,2,Resolved,2026-12-10T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Gopalapatnam,17.809956,83.284437,3,Open,2026-10-16T00:00:00
+A. Kumar,A burst water pipeline is flooding the street.,Water Supply,Madhurawada,17.80255,83.325457,2,In Progress,2026-11-14T00:00:00
+Anonymous,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Gopalapatnam,17.666686,83.36387,2,Resolved,2026-11-23T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously.,Electricity,Gopalapatnam,17.802572,83.345845,2,In Progress,2026-11-27T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Gajuwaka,17.670212,83.230748,2,In Progress,2026-12-12T00:00:00
+Anonymous,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Gopalapatnam,17.807775,83.306525,1,Resolved,2026-11-15T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,Madhurawada,17.811429,83.317218,3,In Progress,2026-10-25T00:00:00
+S. Rao,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Gopalapatnam,17.724116,83.35038,2,Resolved,2026-12-20T00:00:00
+Resident,Garbage has not been collected for several days.,Sanitation,Gopalapatnam,17.792292,83.335609,1,In Progress,2026-10-11T00:00:00
+Resident,A damaged electric wire is hanging dangerously.,Electricity,Seethammadhara,17.66348,83.372499,1,Open,2026-11-23T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,MVP Colony,17.712315,83.356168,1,In Progress,2026-11-17T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Seethammadhara,17.752073,83.298639,2,In Progress,2026-12-02T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Gopalapatnam,17.761773,83.19987,2,In Progress,2026-10-12T00:00:00
+Resident,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,MVP Colony,17.705414,83.236413,3,In Progress,2026-11-02T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Dwaraka Nagar,17.787801,83.309561,2,In Progress,2026-12-17T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Seethammadhara,17.731535,83.266481,2,In Progress,2026-10-26T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath.,Electricity,Madhurawada,17.818984,83.278436,3,Open,2026-10-21T00:00:00
+S. Rao,Waste is piling up beside the community bins.,Sanitation,Gajuwaka,17.668188,83.246169,3,Resolved,2026-12-04T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,Gopalapatnam,17.709264,83.38554,3,Resolved,2026-11-27T00:00:00
+A. Kumar,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Seethammadhara,17.797834,83.336207,1,Resolved,2026-10-03T00:00:00
+Resident,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,MVP Colony,17.697049,83.257018,1,Open,2026-10-15T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously.,Electricity,Rushikonda,17.741992,83.208298,2,Resolved,2026-11-01T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Madhurawada,17.767394,83.396976,2,Open,2026-12-19T00:00:00
+Anonymous,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,NAD Junction,17.666272,83.314668,2,In Progress,2026-10-12T00:00:00
+Resident,The streetlight outside the park is not working.,Street Lighting,Gajuwaka,17.670968,83.333433,2,Resolved,2026-12-08T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,Seethammadhara,17.68784,83.210943,3,Open,2026-10-19T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,MVP Colony,17.762116,83.326674,1,In Progress,2026-11-18T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,MVP Colony,17.728967,83.23585,1,Open,2026-12-02T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,Gopalapatnam,17.794849,83.27148,2,Resolved,2026-12-17T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,MVP Colony,17.702212,83.361873,3,Open,2026-11-25T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,MVP Colony,17.777312,83.237374,3,Open,2026-10-17T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Madhurawada,17.720675,83.216597,1,Open,2026-10-26T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Rushikonda,17.701812,83.350912,3,Open,2026-11-16T00:00:00
+A. Kumar,A traffic signal is stuck at the junction.,Public Safety,Rushikonda,17.792518,83.323765,2,Open,2026-11-15T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,MVP Colony,17.780842,83.394501,3,In Progress,2026-10-15T00:00:00
+Resident,A damaged electric wire is hanging dangerously.,Electricity,Rushikonda,17.750729,83.198313,1,In Progress,2026-10-07T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Gajuwaka,17.681057,83.338939,2,In Progress,2026-11-04T00:00:00
+A. Kumar,No illumination from the lamp post near the park.,Street Lighting,NAD Junction,17.669143,83.199243,1,Open,2026-12-20T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Gopalapatnam,17.760264,83.245768,3,In Progress,2026-10-10T00:00:00
+A. Kumar,No illumination from the lamp post near the park.,Street Lighting,Madhurawada,17.823959,83.20247,3,Resolved,2026-11-05T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop.,Roads,Rushikonda,17.714358,83.185389,3,In Progress,2026-12-11T00:00:00
+A. Kumar,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Gopalapatnam,17.696095,83.219365,2,In Progress,2026-12-12T00:00:00
+Resident,A traffic signal is stuck at the junction.,Public Safety,Rushikonda,17.701847,83.38918,2,In Progress,2026-10-22T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Gajuwaka,17.743544,83.346989,2,Open,2026-11-04T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Seethammadhara,17.665007,83.256632,3,Open,2026-11-30T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Seethammadhara,17.790632,83.267234,2,Open,2026-10-23T00:00:00
+Anonymous,Waste is piling up beside the community bins.,Sanitation,Dwaraka Nagar,17.688353,83.398559,1,Open,2026-12-10T00:00:00
+Resident,A damaged electric wire is hanging dangerously.,Electricity,Dwaraka Nagar,17.711519,83.291099,3,In Progress,2026-11-19T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Seethammadhara,17.729665,83.203278,3,Open,2026-11-03T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,MVP Colony,17.74518,83.359637,2,Resolved,2026-11-05T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,Gopalapatnam,17.824087,83.213933,2,Resolved,2026-12-07T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,MVP Colony,17.677869,83.261005,3,Resolved,2026-10-22T00:00:00
+Anonymous,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,NAD Junction,17.739198,83.331296,2,In Progress,2026-12-16T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,NAD Junction,17.684491,83.287045,3,In Progress,2026-10-22T00:00:00
+S. Rao,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Seethammadhara,17.692527,83.233167,3,In Progress,2026-12-05T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Seethammadhara,17.686508,83.198158,2,Open,2026-11-24T00:00:00
+Anonymous,A traffic signal is stuck at the junction.,Public Safety,Rushikonda,17.737954,83.332595,2,In Progress,2026-10-16T00:00:00
+Resident,No illumination from the lamp post near the park.,Street Lighting,Madhurawada,17.663793,83.367077,3,In Progress,2026-10-09T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Gopalapatnam,17.683188,83.346273,2,Open,2026-12-09T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Madhurawada,17.686129,83.350348,2,In Progress,2026-12-01T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Gopalapatnam,17.760609,83.190272,2,Resolved,2026-10-26T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,MVP Colony,17.658513,83.359623,2,Resolved,2026-10-30T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Gopalapatnam,17.781225,83.204813,3,Open,2026-10-27T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Gajuwaka,17.819653,83.255768,2,Open,2026-10-04T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow.,Drainage,Seethammadhara,17.737679,83.333354,1,Resolved,2026-11-09T00:00:00
+S. Rao,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Dwaraka Nagar,17.72173,83.333246,3,Open,2026-11-21T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe.,Water Supply,NAD Junction,17.789438,83.300709,3,Open,2026-11-06T00:00:00
+S. Rao,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Rushikonda,17.829537,83.261884,3,Resolved,2026-10-02T00:00:00
+Resident,The streetlight outside the park is not working.,Street Lighting,Madhurawada,17.664796,83.247015,2,Open,2026-12-07T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection.,Public Safety,Gopalapatnam,17.788898,83.266894,2,In Progress,2026-10-20T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously.,Electricity,Gopalapatnam,17.812032,83.394586,2,In Progress,2026-10-22T00:00:00
+Resident,No illumination from the lamp post near the park.,Street Lighting,Rushikonda,17.726354,83.249423,3,Resolved,2026-11-20T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,NAD Junction,17.762957,83.306888,2,Resolved,2026-11-10T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Madhurawada,17.787475,83.360121,2,Open,2026-11-02T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Gajuwaka,17.69516,83.308476,2,Resolved,2026-10-15T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection.,Public Safety,MVP Colony,17.824506,83.340043,2,In Progress,2026-10-16T00:00:00
+A. Kumar,Waste is piling up beside the community bins.,Sanitation,Gajuwaka,17.724939,83.39271,1,In Progress,2026-11-30T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow.,Drainage,Gopalapatnam,17.754946,83.186025,2,Resolved,2026-10-22T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,NAD Junction,17.808831,83.231114,1,Open,2026-10-27T00:00:00
+A. Kumar,A traffic signal is stuck at the junction.,Public Safety,NAD Junction,17.701812,83.300574,2,Open,2026-11-16T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Gopalapatnam,17.664772,83.196842,3,In Progress,2026-10-07T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Dwaraka Nagar,17.774775,83.299613,2,Resolved,2026-11-19T00:00:00
+A. Kumar,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Gajuwaka,17.66278,83.193001,2,In Progress,2026-12-02T00:00:00
+A. Kumar,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Gopalapatnam,17.746716,83.276257,2,In Progress,2026-11-10T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged.,Drainage,Rushikonda,17.780012,83.194157,3,In Progress,2026-10-29T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously.,Electricity,Rushikonda,17.786636,83.281446,2,In Progress,2026-10-12T00:00:00
+Resident,A deep pothole has formed near the bus stop.,Roads,Seethammadhara,17.787042,83.184174,1,Resolved,2026-10-08T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,NAD Junction,17.82994,83.249353,1,Resolved,2026-10-13T00:00:00
+S. Rao,The streetlight outside the park is not working.,Street Lighting,Dwaraka Nagar,17.750029,83.266349,2,Open,2026-11-01T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Dwaraka Nagar,17.665043,83.248037,1,Open,2026-12-02T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,MVP Colony,17.804919,83.290525,2,Open,2026-10-12T00:00:00
+S. Rao,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,NAD Junction,17.66184,83.275674,1,Resolved,2026-11-02T00:00:00
+Resident,The streetlight outside the park is not working.,Street Lighting,Seethammadhara,17.773375,83.246681,2,Resolved,2026-12-20T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Madhurawada,17.785742,83.345682,1,Open,2026-10-26T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Rushikonda,17.67936,83.23051,2,In Progress,2026-10-05T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Madhurawada,17.724132,83.217484,3,In Progress,2026-10-05T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,Gajuwaka,17.730296,83.370554,2,Open,2026-12-18T00:00:00
+Anonymous,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Rushikonda,17.805185,83.181421,1,Resolved,2026-12-21T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Gajuwaka,17.681588,83.394569,3,Open,2026-12-19T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,MVP Colony,17.715402,83.221433,3,Open,2026-10-19T00:00:00
+Resident,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,MVP Colony,17.748218,83.205903,2,Resolved,2026-11-02T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath.,Electricity,Rushikonda,17.796,83.358486,2,In Progress,2026-12-14T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Gajuwaka,17.699111,83.322695,2,Resolved,2026-10-10T00:00:00
+S. Rao,Garbage has not been collected for several days.,Sanitation,Seethammadhara,17.827393,83.261278,3,Open,2026-12-03T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,NAD Junction,17.678247,83.257416,2,In Progress,2026-12-17T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Madhurawada,17.682433,83.291653,3,In Progress,2026-11-24T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Rushikonda,17.656208,83.215144,2,In Progress,2026-11-07T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Madhurawada,17.758663,83.372687,1,Open,2026-10-09T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow.,Drainage,Seethammadhara,17.773937,83.185954,1,Resolved,2026-10-16T00:00:00
+Anonymous,Waste is piling up beside the community bins.,Sanitation,Rushikonda,17.754394,83.37171,1,Resolved,2026-11-22T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,MVP Colony,17.689871,83.394513,1,Resolved,2026-12-13T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Dwaraka Nagar,17.661415,83.240615,3,Open,2026-10-28T00:00:00
+A. Kumar,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Madhurawada,17.731511,83.371193,2,Open,2026-11-29T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Madhurawada,17.799443,83.356338,2,In Progress,2026-12-17T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,NAD Junction,17.77615,83.234849,2,In Progress,2026-10-06T00:00:00
+Resident,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Gopalapatnam,17.708358,83.326054,2,Open,2026-12-18T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,MVP Colony,17.781487,83.215107,2,Resolved,2026-12-11T00:00:00
+Anonymous,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Seethammadhara,17.773693,83.356538,2,In Progress,2026-11-09T00:00:00
+Resident,A damaged electric wire is hanging dangerously.,Electricity,Seethammadhara,17.703331,83.305462,2,In Progress,2026-12-18T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,Gajuwaka,17.761899,83.317844,2,Resolved,2026-10-11T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Madhurawada,17.806172,83.245808,3,Resolved,2026-11-02T00:00:00
+S. Rao,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Dwaraka Nagar,17.71295,83.333159,2,Open,2026-11-05T00:00:00
+Resident,A burst water pipeline is flooding the street.,Water Supply,Seethammadhara,17.718456,83.3991,2,Open,2026-10-17T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow.,Drainage,NAD Junction,17.69386,83.187786,2,Resolved,2026-12-19T00:00:00
+S. Rao,A burst water pipeline is flooding the street.,Water Supply,Madhurawada,17.689317,83.380183,2,Open,2026-12-07T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,Dwaraka Nagar,17.766178,83.285317,3,Resolved,2026-11-02T00:00:00
+Resident,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,MVP Colony,17.771604,83.239337,1,Open,2026-11-06T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath.,Electricity,Gajuwaka,17.792464,83.338936,2,Resolved,2026-11-11T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Gopalapatnam,17.704715,83.255923,2,Resolved,2026-10-31T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,MVP Colony,17.815746,83.261629,3,In Progress,2026-10-23T00:00:00
+A. Kumar,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Rushikonda,17.754095,83.267889,1,Open,2026-10-28T00:00:00
+Resident,A damaged electric wire is hanging dangerously.,Electricity,Seethammadhara,17.754532,83.314213,2,Open,2026-10-30T00:00:00
+S. Rao,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Dwaraka Nagar,17.808166,83.263022,2,Open,2026-11-27T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,Gajuwaka,17.715677,83.286555,2,In Progress,2026-11-05T00:00:00
+Resident,A traffic signal is stuck at the junction.,Public Safety,Gopalapatnam,17.668966,83.351024,2,In Progress,2026-10-11T00:00:00
+Anonymous,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Rushikonda,17.692144,83.232875,2,In Progress,2026-10-28T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Madhurawada,17.678791,83.254486,1,In Progress,2026-12-17T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,NAD Junction,17.805515,83.236458,2,In Progress,2026-10-07T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Rushikonda,17.779171,83.346721,3,In Progress,2026-12-09T00:00:00
+Resident,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,MVP Colony,17.774424,83.307233,2,Open,2026-11-04T00:00:00
+Resident,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,MVP Colony,17.73588,83.247072,1,In Progress,2026-12-10T00:00:00
+S. Rao,Waste is piling up beside the community bins.,Sanitation,Dwaraka Nagar,17.760634,83.297815,2,Resolved,2026-11-27T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gajuwaka,17.794641,83.312485,2,Resolved,2026-11-14T00:00:00
+Anonymous,Garbage has not been collected for several days.,Sanitation,NAD Junction,17.664588,83.373943,2,Open,2026-11-08T00:00:00
+Resident,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Rushikonda,17.797208,83.208455,1,Resolved,2026-12-18T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,Gajuwaka,17.666332,83.340107,2,Open,2026-11-22T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Seethammadhara,17.82814,83.240408,1,Open,2026-10-05T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,NAD Junction,17.705998,83.217558,1,Resolved,2026-11-30T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,Gopalapatnam,17.666027,83.383707,3,In Progress,2026-10-17T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,MVP Colony,17.704115,83.316847,2,Resolved,2026-10-31T00:00:00
+Resident,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Gopalapatnam,17.750518,83.372977,1,In Progress,2026-11-29T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,MVP Colony,17.699366,83.22703,2,Open,2026-10-08T00:00:00
+A. Kumar,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Gajuwaka,17.8066,83.337542,3,In Progress,2026-12-18T00:00:00
+Anonymous,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Gopalapatnam,17.755543,83.2634,2,Open,2026-10-28T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Rushikonda,17.706476,83.330348,1,Resolved,2026-10-16T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.748354,83.218298,3,Resolved,2026-12-11T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow.,Drainage,Seethammadhara,17.718115,83.203636,2,In Progress,2026-12-13T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Rushikonda,17.72474,83.243359,1,In Progress,2026-10-17T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow.,Drainage,Dwaraka Nagar,17.719325,83.302476,1,Open,2026-12-13T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow.,Drainage,Dwaraka Nagar,17.652166,83.22832,2,Resolved,2026-11-01T00:00:00
+S. Rao,The streetlight outside the park is not working.,Street Lighting,Madhurawada,17.719051,83.261012,2,In Progress,2026-12-12T00:00:00
+Resident,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Seethammadhara,17.820596,83.395706,3,In Progress,2026-10-30T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,Gopalapatnam,17.666353,83.21714,3,Resolved,2026-10-05T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,NAD Junction,17.708719,83.319738,2,Open,2026-10-16T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Madhurawada,17.683745,83.346066,1,Open,2026-12-14T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,MVP Colony,17.784973,83.275091,2,In Progress,2026-10-15T00:00:00
+Resident,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Dwaraka Nagar,17.668116,83.231356,1,Open,2026-11-14T00:00:00
+Resident,A burst water pipeline is flooding the street.,Water Supply,Gopalapatnam,17.80217,83.284724,2,Resolved,2026-12-05T00:00:00
+A. Kumar,A traffic signal is stuck at the junction.,Public Safety,Gajuwaka,17.710501,83.258646,2,Resolved,2026-11-15T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Rushikonda,17.804532,83.371851,1,Resolved,2026-11-22T00:00:00
+Anonymous,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Gajuwaka,17.650307,83.206412,1,In Progress,2026-10-14T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,NAD Junction,17.797277,83.311859,1,Open,2026-12-16T00:00:00
+Anonymous,No illumination from the lamp post near the park.,Street Lighting,NAD Junction,17.800835,83.39145,1,In Progress,2026-10-17T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously.,Electricity,Gajuwaka,17.669504,83.353321,2,In Progress,2026-12-08T00:00:00
+Resident,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Gajuwaka,17.766263,83.256729,3,In Progress,2026-10-10T00:00:00
+Resident,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,NAD Junction,17.687363,83.22558,1,Resolved,2026-10-15T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection.,Public Safety,NAD Junction,17.779707,83.251197,3,Open,2026-10-14T00:00:00
+Resident,Sewage water is backing up because the drain is clogged.,Drainage,Madhurawada,17.677759,83.191311,2,In Progress,2026-12-05T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Gopalapatnam,17.728622,83.25217,3,Resolved,2026-10-13T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,Seethammadhara,17.710244,83.361067,2,In Progress,2026-11-08T00:00:00
+S. Rao,A deep pothole has formed near the bus stop.,Roads,Dwaraka Nagar,17.772966,83.185661,3,Resolved,2026-11-18T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop.,Roads,Madhurawada,17.741889,83.319696,2,In Progress,2026-10-14T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,MVP Colony,17.665906,83.326817,3,Resolved,2026-10-21T00:00:00
+S. Rao,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,NAD Junction,17.769121,83.21334,2,In Progress,2026-10-24T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,NAD Junction,17.811152,83.203969,2,In Progress,2026-10-15T00:00:00
+A. Kumar,A burst water pipeline is flooding the street.,Water Supply,Madhurawada,17.783585,83.283384,2,Resolved,2026-12-04T00:00:00
+A. Kumar,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Madhurawada,17.828255,83.322965,1,In Progress,2026-11-28T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Madhurawada,17.768523,83.27938,2,Resolved,2026-10-23T00:00:00
+Anonymous,Garbage has not been collected for several days.,Sanitation,NAD Junction,17.65153,83.329052,2,Open,2026-12-16T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath.,Electricity,MVP Colony,17.659857,83.221169,2,Resolved,2026-12-09T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gopalapatnam,17.821793,83.388014,3,In Progress,2026-11-25T00:00:00
+S. Rao,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,NAD Junction,17.710621,83.396533,2,In Progress,2026-11-01T00:00:00
+A. Kumar,Sewage water is backing up because the drain is clogged.,Drainage,Gopalapatnam,17.769315,83.267082,3,In Progress,2026-12-09T00:00:00
+Resident,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gajuwaka,17.660288,83.23486,1,In Progress,2026-10-16T00:00:00
+A. Kumar,Garbage has not been collected for several days.,Sanitation,Madhurawada,17.668771,83.310043,1,Resolved,2026-10-05T00:00:00
+A. Kumar,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Gopalapatnam,17.762032,83.236625,1,In Progress,2026-11-16T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gajuwaka,17.753262,83.233526,2,Open,2026-12-14T00:00:00
+S. Rao,A traffic signal is stuck at the junction.,Public Safety,Gajuwaka,17.819428,83.384979,2,Resolved,2026-10-15T00:00:00
+Anonymous,The streetlight outside the park is not working.,Street Lighting,Gopalapatnam,17.756613,83.241083,2,In Progress,2026-11-14T00:00:00
+A. Kumar,Garbage has not been collected for several days.,Sanitation,Seethammadhara,17.71187,83.331136,1,In Progress,2026-11-19T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,NAD Junction,17.664954,83.284738,3,Open,2026-10-13T00:00:00
+S. Rao,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Dwaraka Nagar,17.747686,83.286319,3,Open,2026-10-23T00:00:00
+S. Rao,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Seethammadhara,17.811287,83.189294,2,Resolved,2026-10-04T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously.,Electricity,Rushikonda,17.66438,83.219882,2,Resolved,2026-10-18T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Gajuwaka,17.688456,83.24149,1,Open,2026-10-26T00:00:00
+Anonymous,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Seethammadhara,17.799248,83.399483,2,Resolved,2026-10-22T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,Dwaraka Nagar,17.671333,83.324411,2,Resolved,2026-11-30T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Seethammadhara,17.672749,83.334287,2,In Progress,2026-12-03T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop.,Roads,Rushikonda,17.762409,83.224265,1,Open,2026-12-19T00:00:00
+Resident,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,MVP Colony,17.800758,83.344295,3,In Progress,2026-12-20T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Rushikonda,17.661158,83.288984,2,In Progress,2026-10-29T00:00:00
+A. Kumar,Garbage has not been collected for several days.,Sanitation,NAD Junction,17.663589,83.200553,2,Open,2026-11-07T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Seethammadhara,17.68732,83.237891,2,Resolved,2026-11-05T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow.,Drainage,MVP Colony,17.719841,83.259746,1,Open,2026-10-09T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Gopalapatnam,17.676354,83.216021,3,In Progress,2026-11-22T00:00:00
+S. Rao,No illumination from the lamp post near the park.,Street Lighting,MVP Colony,17.821674,83.299118,1,Resolved,2026-11-12T00:00:00
+A. Kumar,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Madhurawada,17.797718,83.365558,3,Resolved,2026-10-13T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Gopalapatnam,17.65467,83.208249,2,Open,2026-10-29T00:00:00
+Resident,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,MVP Colony,17.819287,83.345831,3,Resolved,2026-10-21T00:00:00
+Resident,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Gajuwaka,17.825344,83.390226,1,In Progress,2026-11-01T00:00:00
+Anonymous,Waste is piling up beside the community bins.,Sanitation,Seethammadhara,17.671174,83.21849,1,Open,2026-10-01T00:00:00
+Anonymous,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Madhurawada,17.714784,83.25483,2,Open,2026-12-17T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,Madhurawada,17.743006,83.252853,2,Open,2026-10-17T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.74855,83.328837,1,Open,2026-11-10T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously.,Electricity,Rushikonda,17.713471,83.228251,2,In Progress,2026-11-11T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Gopalapatnam,17.654667,83.353882,2,Resolved,2026-12-12T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,NAD Junction,17.760957,83.365194,2,Open,2026-10-12T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously.,Electricity,Seethammadhara,17.767855,83.215863,2,In Progress,2026-11-07T00:00:00
+Resident,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Dwaraka Nagar,17.69285,83.206104,2,Open,2026-11-08T00:00:00
+S. Rao,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Seethammadhara,17.817292,83.297416,2,Open,2026-11-09T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,MVP Colony,17.806808,83.336439,1,Resolved,2026-10-10T00:00:00
+S. Rao,The streetlight outside the park is not working.,Street Lighting,Dwaraka Nagar,17.658123,83.34401,3,Open,2026-11-30T00:00:00
+A. Kumar,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Madhurawada,17.802215,83.308839,3,In Progress,2026-11-01T00:00:00
+Anonymous,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,NAD Junction,17.782665,83.321726,1,In Progress,2026-12-03T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,NAD Junction,17.737607,83.383423,2,Resolved,2026-10-02T00:00:00
+Anonymous,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Madhurawada,17.819073,83.308001,3,Resolved,2026-10-17T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Gajuwaka,17.820521,83.189198,1,Resolved,2026-11-03T00:00:00
+A. Kumar,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,MVP Colony,17.774699,83.356534,1,Open,2026-12-13T00:00:00
+Resident,Water is leaking continuously from a broken pipe.,Water Supply,NAD Junction,17.735882,83.225901,3,Resolved,2026-11-22T00:00:00
+S. Rao,Garbage has not been collected for several days.,Sanitation,NAD Junction,17.66652,83.358484,1,In Progress,2026-11-14T00:00:00
+Resident,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,NAD Junction,17.722058,83.235557,3,Open,2026-10-15T00:00:00
+S. Rao,No illumination from the lamp post near the park.,Street Lighting,Gopalapatnam,17.743654,83.343522,2,Open,2026-12-03T00:00:00
+Anonymous,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,NAD Junction,17.800916,83.268932,2,In Progress,2026-12-06T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,MVP Colony,17.720947,83.246039,3,Resolved,2026-11-30T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Rushikonda,17.795964,83.279213,3,In Progress,2026-10-12T00:00:00
+Anonymous,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Rushikonda,17.754635,83.180253,3,Resolved,2026-12-07T00:00:00
+Resident,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,MVP Colony,17.719864,83.375424,3,In Progress,2026-11-02T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Gopalapatnam,17.697648,83.381172,2,Open,2026-12-07T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe.,Water Supply,Gopalapatnam,17.672676,83.363129,1,Open,2026-11-19T00:00:00
+Anonymous,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,NAD Junction,17.747275,83.389219,2,In Progress,2026-12-08T00:00:00
+S. Rao,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Rushikonda,17.729502,83.18768,1,In Progress,2026-10-04T00:00:00
+Resident,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Rushikonda,17.743048,83.327393,1,Open,2026-10-21T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Gajuwaka,17.824539,83.315181,3,Open,2026-10-10T00:00:00
+A. Kumar,A burst water pipeline is flooding the street.,Water Supply,Gopalapatnam,17.819007,83.397332,2,In Progress,2026-11-26T00:00:00
+Anonymous,Waste is piling up beside the community bins. Please resolve this immediately.,Sanitation,Madhurawada,17.766986,83.286277,2,Resolved,2026-10-28T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow.,Drainage,Rushikonda,17.758936,83.30361,2,In Progress,2026-12-01T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.688659,83.183918,2,Resolved,2026-11-02T00:00:00
+S. Rao,A deep pothole has formed near the bus stop.,Roads,NAD Junction,17.765016,83.347681,3,Resolved,2026-10-11T00:00:00
+Anonymous,A deep pothole has formed near the bus stop.,Roads,MVP Colony,17.682494,83.328489,2,Open,2026-11-15T00:00:00
+A. Kumar,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Gajuwaka,17.784788,83.232936,3,Open,2026-11-15T00:00:00
+Anonymous,An exposed cable is hanging low near the footpath.,Electricity,Seethammadhara,17.769954,83.398915,2,In Progress,2026-12-06T00:00:00
+Anonymous,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Dwaraka Nagar,17.824688,83.357636,2,In Progress,2026-10-15T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Gajuwaka,17.760063,83.190437,2,Open,2026-10-14T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe.,Water Supply,Madhurawada,17.697378,83.236282,2,Resolved,2026-10-24T00:00:00
+S. Rao,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,Gajuwaka,17.763482,83.250758,2,In Progress,2026-11-13T00:00:00
+A. Kumar,A deep pothole has formed near the bus stop. Residents are facing daily difficulties.,Roads,Gopalapatnam,17.764431,83.195144,2,Resolved,2026-11-08T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Madhurawada,17.718838,83.336709,3,In Progress,2026-11-29T00:00:00
+S. Rao,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,NAD Junction,17.656092,83.278688,1,In Progress,2026-12-21T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,NAD Junction,17.772456,83.321592,2,Open,2026-11-20T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Madhurawada,17.718317,83.220732,2,Open,2026-11-30T00:00:00
+Anonymous,Traffic lights are not changing at the busy intersection. Please resolve this immediately.,Public Safety,NAD Junction,17.654964,83.255059,2,In Progress,2026-10-29T00:00:00
+S. Rao,Garbage has not been collected for several days.,Sanitation,Dwaraka Nagar,17.756124,83.363684,2,Open,2026-11-04T00:00:00
+Anonymous,A burst water pipeline is flooding the street.,Water Supply,Gopalapatnam,17.664845,83.344839,1,Open,2026-10-05T00:00:00
+Resident,Waste is piling up beside the community bins.,Sanitation,Seethammadhara,17.73705,83.368276,3,Open,2026-11-09T00:00:00
+A. Kumar,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Dwaraka Nagar,17.772511,83.350406,3,Resolved,2026-11-22T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously.,Electricity,MVP Colony,17.657232,83.348635,2,In Progress,2026-11-17T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,Gopalapatnam,17.751709,83.293768,2,Open,2026-11-06T00:00:00
+Anonymous,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Rushikonda,17.660895,83.385834,2,Open,2026-10-17T00:00:00
+A. Kumar,An exposed cable is hanging low near the footpath. Please resolve this immediately.,Electricity,Dwaraka Nagar,17.700857,83.192513,2,In Progress,2026-10-13T00:00:00
+S. Rao,Waste is piling up beside the community bins.,Sanitation,Gopalapatnam,17.774721,83.362818,1,In Progress,2026-12-07T00:00:00
+Anonymous,Sewage water is backing up because the drain is clogged. Please resolve this immediately.,Drainage,Gajuwaka,17.748767,83.316719,2,In Progress,2026-12-15T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,MVP Colony,17.766694,83.180433,1,In Progress,2026-12-08T00:00:00
+Resident,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Dwaraka Nagar,17.724799,83.30108,2,Open,2026-12-16T00:00:00
+A. Kumar,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,Dwaraka Nagar,17.769554,83.339644,2,Open,2026-10-08T00:00:00
+A. Kumar,A damaged electric wire is hanging dangerously.,Electricity,Seethammadhara,17.746388,83.210379,2,In Progress,2026-11-19T00:00:00
+S. Rao,A blocked drain is causing dirty water to overflow.,Drainage,Rushikonda,17.733509,83.199286,3,Open,2026-11-12T00:00:00
+S. Rao,Water is leaking continuously from a broken pipe.,Water Supply,Rushikonda,17.688361,83.37775,2,In Progress,2026-10-21T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Rushikonda,17.827922,83.33353,2,Open,2026-12-12T00:00:00
+S. Rao,A burst water pipeline is flooding the street. Please resolve this immediately.,Water Supply,Madhurawada,17.813373,83.201285,2,In Progress,2026-10-06T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Seethammadhara,17.761251,83.372292,2,Open,2026-11-26T00:00:00
+Resident,Garbage has not been collected for several days.,Sanitation,Rushikonda,17.797419,83.396879,1,Resolved,2026-10-13T00:00:00
+A. Kumar,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,NAD Junction,17.733198,83.217517,1,Resolved,2026-10-19T00:00:00
+S. Rao,No illumination from the lamp post near the park. Please resolve this immediately.,Street Lighting,Seethammadhara,17.813884,83.329485,1,Resolved,2026-12-21T00:00:00
+A. Kumar,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,NAD Junction,17.66925,83.248547,2,In Progress,2026-12-09T00:00:00
+Resident,Waste is piling up beside the community bins.,Sanitation,Seethammadhara,17.805053,83.391351,2,Open,2026-11-30T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously. Residents are facing daily difficulties.,Electricity,NAD Junction,17.807366,83.317899,2,Open,2026-10-05T00:00:00
+S. Rao,A damaged electric wire is hanging dangerously.,Electricity,Rushikonda,17.816838,83.220515,2,Open,2026-10-30T00:00:00
+Anonymous,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Seethammadhara,17.74841,83.283922,1,Open,2026-11-02T00:00:00
+Anonymous,A blocked drain is causing dirty water to overflow. Residents are facing daily difficulties.,Drainage,Gajuwaka,17.744433,83.369542,2,In Progress,2026-10-14T00:00:00
+Anonymous,Large pothole damaging vehicles beside the bus stop. Please resolve this immediately.,Roads,NAD Junction,17.774072,83.370295,1,Resolved,2026-11-06T00:00:00
+Anonymous,The streetlight outside the park is not working.,Street Lighting,Seethammadhara,17.791334,83.255588,2,Open,2026-12-11T00:00:00
+A. Kumar,Large pothole damaging vehicles beside the bus stop.,Roads,Gopalapatnam,17.726381,83.186294,2,In Progress,2026-10-10T00:00:00
+Resident,Water is leaking continuously from a broken pipe. Residents are facing daily difficulties.,Water Supply,Madhurawada,17.810454,83.327545,2,In Progress,2026-10-30T00:00:00
+Resident,Garbage has not been collected for several days. Residents are facing daily difficulties.,Sanitation,NAD Junction,17.775125,83.325355,2,Resolved,2026-11-16T00:00:00
+Resident,A blocked drain is causing dirty water to overflow.,Drainage,Seethammadhara,17.726442,83.306997,2,In Progress,2026-10-23T00:00:00
+Anonymous,The streetlight outside the park is not working. Residents are facing daily difficulties.,Street Lighting,Madhurawada,17.665173,83.210289,2,In Progress,2026-11-10T00:00:00
+Anonymous,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Gopalapatnam,17.80476,83.202966,2,Resolved,2026-11-02T00:00:00
+Resident,A traffic signal is stuck at the junction. Residents are facing daily difficulties.,Public Safety,Seethammadhara,17.724198,83.396948,2,In Progress,2026-11-13T00:00:00
+Resident,Traffic lights are not changing at the busy intersection.,Public Safety,Rushikonda,17.752584,83.358248,1,Resolved,2026-10-30T00:00:00
+A. Kumar,Traffic lights are not changing at the busy intersection.,Public Safety,Gopalapatnam,17.725621,83.209868,3,In Progress,2026-10-20T00:00:00
